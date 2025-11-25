@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+# Virtual env
+.venv/
+venv/
+env_new.env
+venv_coinbase/
+# Logs and temporary files
+logs/
+*.log
+tmp/
+tmp_*
+temp_extracted_data/
+results/
+data/demo/
+
+# Environment files
+.env
+.env.*
+.env.*.local
+.env.paper
+
+# IDE
+.vscode/
+
+# Large archives and backups
+*.zip
+*.tar.gz
+*.7z
+*.rar
+ROLLBACK_SNAPSHOTS/
+_CONSOLIDATION_BACKUP_*/
+backups/
+charter_backups/
+
+# Nested repositories or large generated folders to exclude
+rick_clean_live-copilot-restore-repo-and-clean-errors/
+rick_clean_live/
+RICK_LIVE_PROTOTYPE/
+sent_to_windows_files_and_folders/
+
+# Specific large files identified
+FROZEN_V2_SNAPSHOT_*.zip
